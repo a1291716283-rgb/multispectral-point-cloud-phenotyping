@@ -1,0 +1,13 @@
+numpy
+pandas
+laspy
+rasterio
+pyproj
+geopandas
+shapely>=2.0
+scipy
+scikit-learn
+matplotlib
+openpyxl
+tqdm
+cloth-simulation-filter
